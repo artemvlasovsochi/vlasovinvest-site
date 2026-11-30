@@ -1,138 +1,161 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-l="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Артем Власов | Private Investment & Asset Manager</title>
-
-<link rel="stylesheet" href="style.css">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Артем Власов | Инвестиции в недвижимость и управление активами</title>
+<meta name="description" content="Артем Власов: инвестиции в недвижимость и управление активами для частных капиталов и family office. 150+ сделок, более $100 млн объектов под сопровождением.">
+<style>
+:root{--bg:#edf0ef;--ink:#101c22;--mute:#51626a;--accent:#1d4d4f;--rule:#c4cecf;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e171b;--ink:#e6ecec;--mute:#9fb0b4;--accent:#7fc3bf;--rule:#2a3a40;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans)}
+html[data-l="ru"] [lang="en"],html[data-l="en"] [lang="ru"]{display:none}
+.wrap{max-width:880px;margin:0 auto;padding:0 22px}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--rule)}
+header b{font:600 15px var(--sans);letter-spacing:.02em}
+.sw{display:flex;gap:4px}
+.sw button{font:600 14px var(--sans);background:none;border:1px solid var(--rule);color:var(--mute);padding:6px 12px;border-radius:3px;cursor:pointer}
+html[data-l="ru"] .sw [data-set="ru"],html[data-l="en"] .sw [data-set="en"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.hero{display:grid;grid-template-columns:1fr 210px;gap:36px;align-items:end;padding:52px 0 44px}
+h1{font:400 clamp(34px,6vw,54px)/1.08 var(--serif);margin:0 0 18px;letter-spacing:-.01em}
+.lead{font:400 clamp(19px,2.6vw,23px)/1.4 var(--serif);color:var(--mute);margin:0}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:2px;filter:saturate(.9)}
+section{padding:40px 0;border-top:1px solid var(--rule)}
+h2{font:600 22px/1.2 var(--serif);margin:0 0 22px}
+.ledger{margin:0;padding:0;list-style:none}
+.ledger li{display:grid;grid-template-columns:190px 1fr;gap:6px 28px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)}
+.ledger li:first-child{padding-top:0}
+.ledger strong{font:400 clamp(32px,5vw,42px)/1 var(--serif);color:var(--accent);white-space:nowrap}
+.ledger span{color:var(--ink)}
+.geo{margin:22px 0 0;color:var(--mute)}
+p{margin:0 0 14px;max-width:66ch}
+ul.do{margin:0;padding-left:20px;max-width:66ch}
+ul.do li{margin-bottom:8px}
+.tl{margin:0;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:130px 1fr;gap:4px 28px;padding:0 0 22px}
+.tl time{color:var(--mute);font-variant-numeric:tabular-nums}
+.tl b{display:block;font-weight:600}
+.tl small{display:block;font-size:16px;color:var(--mute);max-width:60ch}
+.contact a{display:inline-block;margin:0 18px 8px 0;font-weight:600}
+.note{font-size:14px;color:var(--mute);margin-top:26px;max-width:66ch}
+footer{padding:26px 0 40px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+@media (max-width:640px){
+.hero{grid-template-columns:1fr;gap:26px;padding-top:34px}
+.hero img{max-width:230px;order:-1}
+.ledger li,.tl li{grid-template-columns:1fr}
+.tl li{padding-bottom:20px}
+}
+</style>
 </head>
-
 <body>
-
-<header class="hero">
-
-<div class="hero-content">
-
-<div class="hero-text">
-
-<div class="lang-switch">
-<button onclick="setLanguage('ru')">RU</button>
-<button onclick="setLanguage('en')">EN</button>
+<div class="wrap">
+<header>
+<b>Артем Власов</b>
+<div class="sw" role="group" aria-label="Language">
+<button type="button" data-set="ru">RU</button><button type="button" data-set="en">EN</button>
 </div>
-
-<h1 id="name">Артем Власов</h1>
-
-<h2 id="title">
-Private Investment & Asset Manager
-</h2>
-
-<p id="subtitle">
-Управление инвестициями • Недвижимость • Family Office Support
-</p>
-
-<div class="hero-buttons">
-
-<a href="https://t.me/Artem_Vlasov_Oazis" target="_blank" class="btn">
-Telegram
-</a>
-
-<a href="https://wa.me/79284476297" target="_blank" class="btn">
-WhatsApp
-</a>
-
-<a href="https://wa.me/79284476297" target="_blank" class="btn btn-gold">
-Запланировать встречу
-</a>
-
-</div>
-
-</div>
-
-<div class="hero-image">
-
-<img src="assets/605BBE76-60B1-4939-9D63-015B234D87D6.png" alt="Artem Vlasov">
-
-</div>
-
-</div>
-
 </header>
 
-<section class="section">
-
-<h3 id="about-title">Обо мне</h3>
-
-<p id="about-text">
-Инвестиционный и операционный менеджер с более чем 16-летним опытом работы в сфере инвестиционного анализа, недвижимости, управления активами и сопровождения частных инвесторов.
-</p>
-
-</section>
-
-<section class="section">
-
-<h3 id="expertise-title">
-Ключевые компетенции
-</h3>
-
-<div class="expertise-grid">
-
-<div>Asset Management</div>
-<div>Real Estate Investments</div>
-<div>Due Diligence</div>
-<div>Investment Analysis</div>
-<div>Family Office Support</div>
-<div>Strategic Planning</div>
-<div>Project Management</div>
-<div>Wealth Preservation</div>
-
+<main>
+<div class="hero">
+<div>
+<h1 lang="ru">Инвестиции в недвижимость и управление активами для частных капиталов и family office</h1>
+<h1 lang="en">Real estate investment and asset management for private capital and family offices</h1>
+<p class="lead" lang="ru">Артем Власов. Подбираю, веду и вывожу из сделок инвестиционные объекты, отчитываюсь владельцу капитала.</p>
+<p class="lead" lang="en">Artem Vlasov. I source, manage and exit investment properties, and report directly to the capital owner.</p>
+</div>
+<img src="https://vlasovinvest.ru/assets/605BBE76-60B1-4939-9D63-015B234D87D6.png" alt="Artem Vlasov" width="420" height="525">
 </div>
 
-</section>
-
-<section class="section">
-
-<h3 id="experience-title">
-Профессиональный опыт
-</h3>
-
-<ul class="experience-list" id="experience-list">
-
-<li>16+ лет профессионального опыта</li>
-<li>Инвестиционный анализ и оценка проектов</li>
-<li>Управление активами и недвижимостью</li>
-<li>Работа с частными инвесторами</li>
-<li>Корпоративный инвестиционный опыт</li>
-
+<section>
+<h2 lang="ru">Результаты</h2><h2 lang="en">Results</h2>
+<ul class="ledger">
+<li><strong>150+</strong><span lang="ru">сделок с апреля 2022 года</span><span lang="en">transactions since April 2022</span></li>
+<li><strong>$100+ <span lang="ru">млн</span><span lang="en">M</span></strong><span lang="ru">стоимость объектов, приобретённых клиентами при моём участии и находящихся под моим постоянным сопровождением</span><span lang="en">value of properties acquired by clients with my involvement and under my ongoing support</span></li>
+<li><strong>25–30%</strong><span lang="ru">объектов веду по генеральной доверенности на распоряжение и продажу</span><span lang="en">of the properties I manage under a general power of attorney to dispose of and sell</span></li>
+<li><strong>50–100%</strong><span lang="ru">рост стоимости за год в завершённых перепродажах. Перепродажи составляют 10–15% от общего объёма инвестиций, остальные объекты остаются в аренде</span><span lang="en">annual price growth in completed resales. Resales make up 10–15% of total invested volume; the remaining properties stay in rental</span></li>
+<li><strong>7–20%</strong><span lang="ru">годовых от аренды на вложенные средства, в зависимости от стадии, на которой куплен объект</span><span lang="en">annual rental yield on invested funds, depending on the stage at which the property was bought</span></li>
 </ul>
-
+<p class="geo" lang="ru">Черноморское побережье, Красная Поляна, Домбай, Алтай, Шерегеш. Новое направление: Камчатка.</p>
+<p class="geo" lang="en">Black Sea coast, Krasnaya Polyana, Dombay, Altai, Sheregesh. New direction: Kamchatka.</p>
 </section>
 
-<section class="section contact">
+<section>
+<h2 lang="ru">Обо мне</h2><h2 lang="en">About</h2>
+<p lang="ru">Работаю в инвестициях и финансах с 2010 года. Начинал в ОАО «РЖД», в инвестиционном блоке Приволжской железной дороги, где лично консолидировал инвестиционный бюджет 3–5 млрд руб. в год: бюджетирование, анализ проектов, контроль тендеров и подрядчиков, отчётность руководству.</p>
+<p lang="ru">С 2017 года работаю с частным капиталом. Сегодня подбираю, сопровождаю и веду инвестиции в недвижимость для частных инвесторов и семейных офисов: от финансовой модели до сделки выхода и отчётности владельцу. Работаю лично с каждым клиентом.</p>
+<p lang="en">I have worked in investment and finance since 2010. I began at JSC Russian Railways (RZD), in the investment division of the Volga Railway, where I personally consolidated an investment budget of RUB 3–5 billion per year: budgeting, project analysis, control of tenders and contractors, reporting to management.</p>
+<p lang="en">Since 2017 I have worked with private capital. Today I source, support and manage real estate investments for private investors and family offices: from the financial model to the exit and reporting to the owner. I work personally with every client.</p>
+</section>
 
-<h3 id="contact-title">Контакты</h3>
+<section>
+<h2 lang="ru">Что я делаю</h2><h2 lang="en">What I do</h2>
+<ul class="do" lang="ru">
+<li>Подбор объектов и due diligence: ликвидность, юридическая чистота, потенциал роста</li>
+<li>Финансовые модели и прогноз доходности</li>
+<li>Переговоры и сопровождение сделки до регистрации</li>
+<li>Мониторинг рынка и конкурентов, решение вместе с клиентом: продавать или оставить в аренде</li>
+<li>Ведение объектов по доверенности: распоряжение, продажа, контроль исполнения обязательств</li>
+<li>Отчётность клиентам в согласованном формате: ежеквартально, раз в полгода или ежегодно</li>
+<li>Работа с юристами и налоговыми консультантами</li>
+<li>Координация управляющих компаний</li>
+</ul>
+<ul class="do" lang="en">
+<li>Property selection and due diligence: liquidity, legal clearance, growth potential</li>
+<li>Financial models and yield forecasts</li>
+<li>Negotiations and transaction support through to registration</li>
+<li>Monitoring of the market and competing offers; deciding together with the client whether to sell or keep renting</li>
+<li>Managing properties under power of attorney: disposal, sale, control of counterparties’ obligations</li>
+<li>Client reporting in the agreed format: quarterly, semi-annual or annual</li>
+<li>Work with lawyers and tax advisors</li>
+<li>Coordination of property management companies</li>
+</ul>
+</section>
 
-<div class="hero-buttons">
+<section>
+<h2 lang="ru">Опыт</h2><h2 lang="en">Experience</h2>
+<ol class="tl" lang="ru">
+<li><time>2022 – н.в.</time><div><b>Инвестиционный консультант по недвижимости</b><small>Private Investment &amp; Asset Manager. Частные инвесторы и семейные офисы.</small></div></li>
+<li><time>2020–2022</time><div><b>Частная практика</b><small>Инвестиционный консалтинг и сопровождение сделок, Сочи.</small></div></li>
+<li><time>2017–2020</time><div><b>Senior Investment Advisor</b><small>Работа с иностранными инвесторами: покупка недвижимости, организация сделок, сопровождение клиентов.</small></div></li>
+<li><time>2010–2016</time><div><b>ОАО «РЖД», Приволжская железная дорога</b><small>Экономист, затем ведущий экономист инвестиционного блока. Лично консолидировал инвестиционный бюджет 3–5 млрд руб. в год: анализ проектов, контроль тендеров и исполнения контрактов, отчётность руководству.</small></div></li>
+</ol>
+<ol class="tl" lang="en">
+<li><time>2022 – present</time><div><b>Real Estate Investment Advisor</b><small>Private Investment &amp; Asset Manager. Private investors and family offices.</small></div></li>
+<li><time>2020–2022</time><div><b>Private practice</b><small>Investment consulting and transaction support, Sochi.</small></div></li>
+<li><time>2017–2020</time><div><b>Senior Investment Advisor</b><small>Foreign investors: property acquisition, transaction organisation, client support.</small></div></li>
+<li><time>2010–2016</time><div><b>JSC Russian Railways, Volga Railway</b><small>Economist, then lead economist in the investment division. Personally consolidated an investment budget of RUB 3–5 billion per year: project analysis, control of tenders and contract performance, reporting to management.</small></div></li>
+</ol>
+<p lang="ru"><b>Образование:</b> Саратовский государственный социально-экономический университет, 2009, экономист-менеджер. Английский B2.</p>
+<p lang="en"><b>Education:</b> Saratov State Socio-Economic University, 2009, economist-manager. English B2.</p>
+</section>
 
-<a href="https://t.me/Artem_Vlasov_Oazis" target="_blank" class="btn">
-Telegram
-</a>
+<section class="contact">
+<h2 lang="ru">Контакты</h2><h2 lang="en">Contact</h2>
+<a href="https://t.me/Artem_Vlasov_Oazis">Telegram</a>
+<a href="https://wa.me/79284476297">WhatsApp</a>
+<p class="note" lang="ru">Сочи.</p>
+<p class="note" lang="en">Based in Sochi.</p>
+</section>
+</main>
 
-<a href="https://wa.me/79284476297" target="_blank" class="btn">
-WhatsApp
-</a>
-
-<a href="https://wa.me/79284476297" target="_blank" class="btn btn-gold">
-Запланировать встречу
-</a>
-
+<footer>
+<span lang="ru">Результаты прошлых сделок не гарантируют будущей доходности.</span>
+<span lang="en">Past results do not guarantee future returns.</span>
+</footer>
 </div>
-
-</section>
-
-<script src="script.js"></script>
-
+<script>
+(function(){
+var h=document.documentElement;
+function set(l){h.setAttribute("data-l",l);h.lang=l;try{localStorage.setItem("l",l)}catch(e){}}
+try{var s=localStorage.getItem("l");if(s==="en"||s==="ru")set(s)}catch(e){}
+document.querySelectorAll("[data-set]").forEach(function(b){b.addEventListener("click",function(){set(b.getAttribute("data-set"))})});
+})();
+</script>
 </body>
 </html>
+
